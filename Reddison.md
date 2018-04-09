@@ -3,4 +3,5 @@
 + [redisson example](https://github.com/redisson/redisson-examples)
 
 # 分布式锁
-[说明](https://www.jianshu.com/p/cde0700f0128)
+[官方说明](https://github.com/redisson/redisson/wiki/8.-Distributed-locks-and-synchronizers)
+[中文说明](https://www.jianshu.com/p/cde0700f0128)
